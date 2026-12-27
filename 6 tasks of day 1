@@ -1,0 +1,45 @@
+#task 1
+shirt=800
+shose=1200
+discount=150
+total=shirt+shose
+final_cost=total-discount
+print("total amount:",total)
+print("discount:",discount)
+print("final cost amount:",final_cost)
+
+#task 2
+cost=180
+members=5
+total=cost*members
+print("total:",total)
+
+#task 3
+salary=25000
+bonus=3500
+deduction=1200
+total=salary+bonus
+final_salery=total-deduction
+print("total salery:",total)
+print("deduction:",deduction)
+print("final salery:",final_salery)
+
+#task 4
+total=2400
+members=4
+total=total/members
+print("total:",total)
+
+#task 5
+slices=25
+friends=5
+equel_slices=slices//friends
+print("equel slices:",equel_slices)
+
+#task 6
+minutes=185
+hours=minutes//60
+remaining_minutes=minutes%60
+print("hours:",hours)
+print("remaining minetes:",remaining_minutes)
+
